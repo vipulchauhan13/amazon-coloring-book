@@ -16,4 +16,7 @@ Cloud sessions are temporary. Anything not committed and pushed is lost when the
 
 ## Current state
 
-- Business description: `NOT SET`. The owner has named the repository `amazon-coloring-book`; what is sold, where, and how is to be confirmed by the owner before any structure is built.
+- Business: a test of whether an AI-made children's colouring book can sell as a paperback on Amazon KDP. Print quality and KDP's file rules matter more than speed.
+- The owner's full brief and production steps are in `brief.md`. Follow its steps in order and stop at each approval point.
+- All image generation goes through the Everygen connector. Do not draw pages with code or SVG.
+- Not set by the owner yet: the name for the title and copyright pages, and the Everygen credit budget. Do not guess either.
