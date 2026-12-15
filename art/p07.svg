@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1000" width="750" height="1000">
+<rect width="750" height="1000" fill="white"/>
+<g stroke="black" stroke-width="7.0" stroke-linejoin="round" stroke-linecap="round">
+<rect x="50" y="884" width="650" height="44" rx="22" fill="white"/>
+<ellipse cx="140" cy="160" rx="56" ry="56" fill="white"/>
+<path d="M140,160 L140,124" fill="none"/>
+<path d="M140,160 L166,174" fill="none"/>
+<rect x="452" y="120" width="236" height="216" rx="18" fill="white"/>
+<path d="M570,120 L570,336" fill="none"/>
+<path d="M452,228 L688,228" fill="none"/>
+<rect x="436" y="100" width="268" height="24" rx="12" fill="white"/>
+<path d="M452,124 L520,124 Q512,230 452,292 Z" fill="white"/>
+<path d="M688,124 L620,124 Q628,230 688,292 Z" fill="white"/>
+<rect x="418" y="640" width="280" height="244" rx="18" fill="white"/>
+<rect x="452" y="724" width="212" height="128" rx="18" fill="white"/>
+<rect x="470" y="694" width="176" height="16" rx="8" fill="white"/>
+<ellipse cx="470" cy="668" rx="13" ry="13" fill="white"/>
+<ellipse cx="558" cy="668" rx="13" ry="13" fill="white"/>
+<ellipse cx="646" cy="668" rx="13" ry="13" fill="white"/>
+<path d="M498,764 L505.6,779.5 L522.7,782 L510.4,794 L513.3,811 L498,803 L482.7,811 L485.6,794 L473.3,782 L490.4,779.5Z" fill="white"/>
+<path d="M560,812.4 C532.7,794.2 528.5,769 546.7,766.9 C555.1,766.2 560,773.2 560,778.8 C560,773.2 564.9,766.2 573.3,766.9 C591.5,769 587.3,794.2 560,812.4 Z" fill="white"/>
+<ellipse cx="620" cy="790" rx="24" ry="24" fill="white"/>
+<rect x="396" y="604" width="314" height="38" rx="16" fill="white"/>
+<ellipse cx="566" cy="594" rx="112" ry="24" fill="white"/>
+<path d="M666,548 L673.1,562.3 L688.8,564.6 L677.4,575.7 L680.1,591.4 L666,584 L651.9,591.4 L654.6,575.7 L643.2,564.6 L658.9,562.3Z" fill="white"/>
+<g transform="translate(0 0) rotate(-10 540 548)">
+<rect x="430" y="538" width="220" height="20" rx="10" fill="white"/>
+<rect x="466" y="524" width="148" height="48" rx="24" fill="white"/>
+</g>
+<g transform="translate(24 0)">
+<rect x="150" y="772" width="22" height="112" rx="9" fill="white"/>
+<rect x="288" y="772" width="22" height="112" rx="9" fill="white"/>
+<rect x="150" y="818" width="160" height="18" rx="9" fill="white"/>
+<rect x="126" y="746" width="208" height="30" rx="13" fill="white"/>
+<ellipse cx="212" cy="290" rx="11" ry="26" fill="white" transform="rotate(-24 212 290)"/>
+<ellipse cx="232" cy="284" rx="11" ry="28" fill="white"/>
+<ellipse cx="252" cy="290" rx="11" ry="26" fill="white" transform="rotate(24 252 290)"/>
+<path d="M194,690 L194,724" fill="none" stroke-width="27"/>
+<path d="M194,690 L194,724" fill="none" stroke="white" stroke-width="13"/>
+<path d="M266,690 L266,724" fill="none" stroke-width="27"/>
+<path d="M266,690 L266,724" fill="none" stroke="white" stroke-width="13"/>
+<ellipse cx="190" cy="732" rx="40" ry="20" fill="white"/>
+<path d="M177,734 L177,750" fill="none"/>
+<path d="M203,734 L203,750" fill="none"/>
+<ellipse cx="270" cy="732" rx="40" ry="20" fill="white"/>
+<path d="M257,734 L257,750" fill="none"/>
+<path d="M283,734 L283,750" fill="none"/>
+<path d="M150,584C143,580.7 121.7,622.3 118,640C114.3,657.7 121,686.7 128,690C135,693.3 156.3,677.7 160,660C163.7,642.3 157,587.3 150,584Z" fill="white"/>
+<ellipse cx="230" cy="616" rx="92" ry="96" fill="white"/>
+<ellipse cx="230" cy="640" rx="50" ry="54" fill="white"/>
+<ellipse cx="230" cy="412" rx="130" ry="112" fill="white"/>
+<ellipse cx="166" cy="400" rx="19" ry="24" fill="white"/>
+<ellipse cx="160.7" cy="392.8" rx="6.8" ry="6.8" fill="white"/>
+<ellipse cx="294" cy="400" rx="19" ry="24" fill="white"/>
+<ellipse cx="288.7" cy="392.8" rx="6.8" ry="6.8" fill="white"/>
+<ellipse cx="146" cy="452" rx="20" ry="12" fill="white"/>
+<ellipse cx="314" cy="452" rx="20" ry="12" fill="white"/>
+<ellipse cx="230" cy="452" rx="44" ry="21" fill="white"/>
+<path d="M194,452 q36,14 72,0" fill="none"/>
+</g>
+<path d="M330,596 L424,568" fill="none" stroke-width="49"/>
+<path d="M330,596 L424,568" fill="none" stroke="white" stroke-width="35"/>
+</g>
+</svg>

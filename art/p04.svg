@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1000" width="750" height="1000">
+<rect width="750" height="1000" fill="white"/>
+<g stroke="black" stroke-width="7.0" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="375" cy="872" rx="322" ry="44" fill="white"/>
+<rect x="48" y="120" width="210" height="520" rx="16" fill="white"/>
+<path d="M48,270 L258,270" fill="none"/>
+<path d="M48,430 L258,430" fill="none"/>
+<rect x="70" y="160" width="36" height="108" rx="6" fill="white"/>
+<rect x="108" y="178" width="40" height="90" rx="6" fill="white"/>
+<rect x="150" y="150" width="34" height="118" rx="6" fill="white"/>
+<rect x="196" y="172" width="38" height="100" rx="6" fill="white" transform="rotate(14 215 222)"/>
+<rect x="68" y="326" width="40" height="102" rx="6" fill="white"/>
+<rect x="110" y="308" width="34" height="120" rx="6" fill="white"/>
+<rect x="146" y="338" width="44" height="90" rx="6" fill="white"/>
+<rect x="202" y="318" width="36" height="110" rx="6" fill="white"/>
+<rect x="70" y="572" width="150" height="30" rx="6" fill="white"/>
+<rect x="84" y="542" width="130" height="30" rx="6" fill="white"/>
+<path d="M652,300 L652,842" fill="none" stroke-width="21"/>
+<path d="M652,300 L652,842" fill="none" stroke="white" stroke-width="7"/>
+<ellipse cx="652" cy="848" rx="50" ry="16" fill="white"/>
+<path d="M614,160 L690,160 L706,300 L598,300Z" fill="white"/>
+<path d="M150,772C141,738.7 154.3,684 172,650C189.7,616 222.2,585.3 256,568C289.8,550.7 335.3,546 375,546C414.7,546 460.2,550.7 494,568C527.8,585.3 560.3,616 578,650C595.7,684 609,738.7 600,772C591,805.3 561.5,834.3 524,850C486.5,865.7 424.7,866 375,866C325.3,866 263.5,865.7 226,850C188.5,834.3 159,805.3 150,772Z" fill="white"/>
+<rect x="62" y="846" width="150" height="34" rx="8" fill="white"/>
+<rect x="76" y="812" width="122" height="34" rx="8" fill="white"/>
+<path d="M450,700C464.3,701 516.7,714.3 536,706C555.3,697.7 564,667 566,650C568,633 551,611.7 548,604" fill="none" stroke-width="41"/>
+<path d="M450,700C464.3,701 516.7,714.3 536,706C555.3,697.7 564,667 566,650C568,633 551,611.7 548,604" fill="none" stroke="white" stroke-width="27"/>
+<path d="M262,366C245.7,357.7 237.3,271 252,262C266.7,253 348.3,294.7 350,312C351.7,329.3 278.3,374.3 262,366Z" fill="white"/>
+<path d="M488,366C504.3,357.7 512.7,271 498,262C483.3,253 401.7,294.7 400,312C398.3,329.3 471.7,374.3 488,366Z" fill="white"/>
+<path d="M280,346C272,342 268.7,298.7 276,294C283.3,289.3 323.3,309.3 324,318C324.7,326.7 288,350 280,346Z" fill="white"/>
+<path d="M470,346C478,342 481.3,298.7 474,294C466.7,289.3 426.7,309.3 426,318C425.3,326.7 462,350 470,346Z" fill="white"/>
+<ellipse cx="375" cy="650" rx="100" ry="104" fill="white"/>
+<ellipse cx="308" cy="756" rx="44" ry="38" fill="white"/>
+<path d="M295,724 L295,742" fill="none"/>
+<path d="M321,724 L321,742" fill="none"/>
+<ellipse cx="442" cy="756" rx="44" ry="38" fill="white"/>
+<path d="M429,724 L429,742" fill="none"/>
+<path d="M455,724 L455,742" fill="none"/>
+<ellipse cx="375" cy="420" rx="134" ry="114" fill="white"/>
+<ellipse cx="312" cy="420" rx="19" ry="24" fill="white"/>
+<ellipse cx="306.7" cy="412.8" rx="6.8" ry="6.8" fill="white"/>
+<ellipse cx="438" cy="420" rx="19" ry="24" fill="white"/>
+<ellipse cx="432.7" cy="412.8" rx="6.8" ry="6.8" fill="white"/>
+<ellipse cx="290" cy="470" rx="20" ry="12" fill="white"/>
+<ellipse cx="460" cy="470" rx="20" ry="12" fill="white"/>
+<path d="M362,448C364.2,445.7 385.8,445.7 388,448C390.2,450.3 379.3,462 375,462C370.7,462 359.8,450.3 362,448Z" fill="white"/>
+<path d="M339,470 q9,12 18,0 q9,12 18,0" fill="none"/>
+<path d="M250,446 L196,436" fill="none"/>
+<path d="M250,468 L198,480" fill="none"/>
+<path d="M500,446 L554,436" fill="none"/>
+<path d="M500,468 L552,480" fill="none"/>
+<path d="M266,546 L375,572 L484,546 L484,660 L375,686 L266,660Z" fill="white"/>
+<path d="M375,572 L375,686" fill="none"/>
+<path d="M322,588 L329.6,603.5 L346.7,606 L334.4,618 L337.3,635 L322,627 L306.7,635 L309.6,618 L297.3,606 L314.4,603.5Z" fill="white"/>
+<path d="M428,637 C399.9,618.3 395.6,592.4 414.3,590.2 C423,589.5 428,596.7 428,602.5 C428,596.7 433,589.5 441.7,590.2 C460.4,592.4 456.1,618.3 428,637 Z" fill="white"/>
+<ellipse cx="262" cy="612" rx="27" ry="27" fill="white"/>
+<ellipse cx="488" cy="612" rx="27" ry="27" fill="white"/>
+</g>
+</svg>

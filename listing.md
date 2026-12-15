@@ -26,7 +26,7 @@ A sweet gift for birthdays, holidays, rainy days and quiet time.
 2. kindergarten coloring book ages 4-8
 3. bold and easy coloring book for kids
 4. kawaii animal coloring pages
-5. simple big pictures for beginners
+5. colouring book for children ages 3-8
 6. activity book for girls and boys
 7. birthday gift for 4 5 6 year old
 

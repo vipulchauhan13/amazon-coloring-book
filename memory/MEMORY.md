@@ -10,8 +10,11 @@
 
 - 2026-12-15: Standing preference: never use the em dash character (U+2014), anywhere. Owner's words: "do not use this character at all okay ... never".
 
+- 2026-12-15: The owner waived the approval gates and delegated title and style: "any, we need to try, learn adapt and optimize until it works"; "create the best selling style". Claude chose the title *Little Paws, Big Days* (the "Busy..." options were too close to the existing "My Busy Baby Animals Coloring Book" series), US spelling "coloring", and a bolder line.
+- 2026-12-15: The owner wants the book available in all Amazon marketplaces: "we should have it available in all markets possible no?".
+
 ## Open
 
-- 2026-12-15: Step 2 (three titles, 20-scene list) and Step 3 (style test: `preview/p01.png` bunny baking, `preview/p02.png` elephant bath) were shown to the owner. Waiting for their approval of title, scene list and style before drawing pages 3-20.
-- The owner has not given the name for the title and copyright pages.
-- Not yet asked or answered: which Amazon marketplace is the main target (decides "colouring" or "coloring" in the title and keywords).
+- The pen name is still not set. The owner asked what it means; Claude explained it on 2026-12-15. Final (non-draft) files wait on it.
+- Known weak spots in book 1 if it is revised: p06 slide chute has a small kink behind the ladder; p19 squirrel's face reads a little like a cat; p18 giraffe's face reads a little like a calf; p12 monkey has thinner limbs than other pages. The overall style is flatter than image-model art; that is the first thing to change if the book does not sell.
+- Evidence for "what sells" is thin (vendor blogs only). Treat sales data from the live listing as the real test.

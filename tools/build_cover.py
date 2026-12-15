@@ -139,7 +139,7 @@ def cover_svg(spine_in, previews):
     # title panel (cloud-like card)
     a.rrect(f(55), 66, 740, 366, r=70, fill=CLOUD)
     # sun peeking from the corner and small clouds
-    a.sun(f(742), 522, r=42)
+    a.sun(f(742), 545, r=42)
     a.e[-1] = a.e[-1].replace('fill="white"', f'fill="{SUN}"')
     # flowers in the grass
     for x, y, col in ((70, 985, "#FF9EC4"), (800, 965, "#FFD84D")):
@@ -203,6 +203,9 @@ def build(draft=False):
     for line in cfg["subtitle_lines"]:
         boxes.append(text_centre(page, line, fx, y, 23, bold=False))
         y += 29
+
+    if cfg.get("author"):
+        boxes.append(text_centre(page, cfg["author"], (FX + 610) * k, 1066 * k, 20))
 
     # back: blurb (typeset)
     bx = (BX + 425) * k

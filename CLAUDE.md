@@ -21,7 +21,17 @@ Cloud sessions are temporary. Anything not committed and pushed is lost when the
 ## Current state
 
 - Business: a test of whether an AI-made children's colouring book can sell as a paperback on Amazon KDP. Print quality and KDP's file rules matter more than speed.
-- The owner's full brief and production steps are in `brief.md`. Follow its steps in order and stop at each approval point.
-- Image method (changed by the owner on 2026-12-15): no Everygen. The owner said: "You don't have to use any Everygen connector use your own claude and anthorpic models to do the job". Anthropic has no image-generation model, so Claude draws every page as vector line art in code. This replaces the brief's "don't draw the pages yourself with code or SVG" and its credit budget.
-- How pages are drawn: `tools/kit.py` holds the shared style (750 x 1000 canvas, one line weight, shared eyes, cheeks and mouths). Each page is a script in `pages/` that writes `art/pNN.svg` and a preview in `preview/pNN.png`. Reuse the kit for every page so the book looks like one artist drew it. Needs `pip install cairosvg pymupdf`.
-- Not set by the owner yet: the name for the title and copyright pages. Do not guess it.
+- The owner's original brief is in `brief.md`. Two parts of it were later changed by the owner (see the next two points).
+- Image method (changed by the owner on 2026-12-15): no Everygen. The owner said: "You don't have to use any Everygen connector use your own claude and anthorpic models to do the job". Anthropic has no image-generation model, so Claude draws every page as vector line art in code. No credits are involved.
+- Approvals (2026-12-15): the owner waived the step-by-step approvals. On the title: "any, we need to try, learn adapt and optimize until it works". On the style: "create the best selling style". On markets: "we should have it available in all markets possible no?".
+- Book 1 is built as DRAFT files: *Little Paws, Big Days: A Cute Baby Animal Coloring Book for Kids Ages 3-8*, 20 drawings, 44 pages. `output/interior-DRAFT.pdf` and `output/cover-DRAFT.pdf` pass every check in `tools/check_pdf.py`. Nothing has been uploaded to KDP; only the owner can do that.
+- Still needed from the owner: the pen name. `book.json` has `"author": null`; do not guess it. Once given, set it there and run the three build commands below without `--draft`.
+
+## How the book is made
+
+- `tools/kit.py`: the shared style (750 x 1000 canvas, one line weight of 7, shared eyes, cheeks, mouths and props). Every page uses it so the book looks like one artist drew it.
+- `pages/pNN_name.py`: one script per drawing; writes `art/pNN.svg` and `preview/pNN.png`.
+- `book.json`: title, subtitle, author, page order, and which two pages show on the back cover.
+- `python3 tools/build_interior.py [--draft]`, `python3 tools/build_cover.py [--draft]`, `python3 tools/check_pdf.py [--draft]`: build and verify the print files in `output/`.
+- `listing.md`: title, description, keywords, categories and KDP setup notes.
+- Needs `pip install cairosvg pymupdf pillow`. Fonts are in `fonts/` (Fredoka, SIL Open Font Licence).
