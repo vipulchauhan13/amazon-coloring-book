@@ -24,8 +24,8 @@ Cloud sessions are temporary. Anything not committed and pushed is lost when the
 - The owner's original brief is in `brief.md`. Two parts of it were later changed by the owner (see the next two points).
 - Image method (changed by the owner on 2026-12-15): no Everygen. The owner said: "You don't have to use any Everygen connector use your own claude and anthorpic models to do the job". Anthropic has no image-generation model, so Claude draws every page as vector line art in code. No credits are involved.
 - Approvals (2026-12-15): the owner waived the step-by-step approvals. On the title: "any, we need to try, learn adapt and optimize until it works". On the style: "create the best selling style". On markets: "we should have it available in all markets possible no?".
-- Book 1 is built as DRAFT files: *Little Paws, Big Days: A Cute Baby Animal Coloring Book for Kids Ages 3-8*, 20 drawings, 44 pages. `output/interior-DRAFT.pdf` and `output/cover-DRAFT.pdf` pass every check in `tools/check_pdf.py`. Nothing has been uploaded to KDP; only the owner can do that.
-- Still needed from the owner: the pen name. `book.json` has `"author": null`; do not guess it. Once given, set it there and run the three build commands below without `--draft`.
+- Book 1 is built: *Little Paws, Big Days: A Cute Baby Animal Coloring Book for Kids Ages 3-8*, 20 drawings, 44 pages. `output/interior.pdf` and `output/cover.pdf` pass every check in `tools/check_pdf.py`. Nothing has been uploaded to KDP; only the owner can do that.
+- Pen name: Vee Bloom, proposed by Claude on 2026-12-15 after the owner said "come up with a name artistic based on my personality". The owner has not yet confirmed it. KDP does not allow the author name to change after publication, so confirm it with the owner before they upload. To change it, edit `author` in `book.json` and rerun the three build commands below.
 
 ## How the book is made
 

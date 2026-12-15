@@ -15,6 +15,6 @@
 
 ## Open
 
-- The pen name is still not set. The owner asked what it means; Claude explained it on 2026-12-15. Final (non-draft) files wait on it.
+- Pen name: the owner asked Claude to choose (2026-12-15: "come up with a name artistic based on my personality"). Claude proposed Vee Bloom and built the final files with it; alternatives offered were Vee Tinker, Milo Wren and Indigo Quill. Not yet confirmed by the owner.
 - Known weak spots in book 1 if it is revised: p06 slide chute has a small kink behind the ladder; p19 squirrel's face reads a little like a cat; p18 giraffe's face reads a little like a calf; p12 monkey has thinner limbs than other pages. The overall style is flatter than image-model art; that is the first thing to change if the book does not sell.
 - Evidence for "what sells" is thin (vendor blogs only). Treat sales data from the live listing as the real test.
