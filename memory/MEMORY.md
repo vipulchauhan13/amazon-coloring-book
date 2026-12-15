@@ -15,6 +15,7 @@
 
 ## Open
 
-- Pen name: the owner asked Claude to choose (2026-12-15: "come up with a name artistic based on my personality"). Claude proposed Vee Bloom and built the final files with it; alternatives offered were Vee Tinker, Milo Wren and Indigo Quill. Not yet confirmed by the owner.
+- 2026-12-15: Pen name decided by the owner: "use this one: Indigo Quill". Final files are built with it.
+- 2026-12-15: The owner asked to start with Amazon KDP and has no account. Claude wrote `kdp-setup.md`. Waiting for the owner to create the account (identity, bank, tax) and upload. Next useful step after that: record the live listing link and price here, then watch sales.
 - Known weak spots in book 1 if it is revised: p06 slide chute has a small kink behind the ladder; p19 squirrel's face reads a little like a cat; p18 giraffe's face reads a little like a calf; p12 monkey has thinner limbs than other pages. The overall style is flatter than image-model art; that is the first thing to change if the book does not sell.
 - Evidence for "what sells" is thin (vendor blogs only). Treat sales data from the live listing as the real test.

@@ -25,7 +25,8 @@ Cloud sessions are temporary. Anything not committed and pushed is lost when the
 - Image method (changed by the owner on 2026-12-15): no Everygen. The owner said: "You don't have to use any Everygen connector use your own claude and anthorpic models to do the job". Anthropic has no image-generation model, so Claude draws every page as vector line art in code. No credits are involved.
 - Approvals (2026-12-15): the owner waived the step-by-step approvals. On the title: "any, we need to try, learn adapt and optimize until it works". On the style: "create the best selling style". On markets: "we should have it available in all markets possible no?".
 - Book 1 is built: *Little Paws, Big Days: A Cute Baby Animal Coloring Book for Kids Ages 3-8*, 20 drawings, 44 pages. `output/interior.pdf` and `output/cover.pdf` pass every check in `tools/check_pdf.py`. Nothing has been uploaded to KDP; only the owner can do that.
-- Pen name: Vee Bloom, proposed by Claude on 2026-12-15 after the owner said "come up with a name artistic based on my personality". The owner has not yet confirmed it. KDP does not allow the author name to change after publication, so confirm it with the owner before they upload. To change it, edit `author` in `book.json` and rerun the three build commands below.
+- Pen name: Indigo Quill, chosen by the owner on 2026-12-15 ("use this one: Indigo Quill"). It is in `book.json` and on the title page, copyright page and cover.
+- KDP: the owner has no KDP account yet (2026-12-15: "I don't have anything setup there"). `kdp-setup.md` is the step-by-step guide with every field value. Only the owner can create the account and upload.
 
 ## How the book is made
 

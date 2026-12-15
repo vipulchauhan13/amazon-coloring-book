@@ -42,4 +42,4 @@ Category names are from memory and must be confirmed in KDP's category picker wh
 - AI content question: answer yes for images and text. KDP's content guidelines require AI-generated text, cover images and interior images to be declared (checked 2026-12-15: https://kdp.amazon.com/en_US/help/topic/G200672390).
 - Reading age: 3 to 8.
 - Interior: black and white, white paper, 8.5 x 11 in, no bleed. Cover: paperback, matte or glossy is the owner's choice.
-- The author field takes the pen name. KDP says the author name cannot be changed after publication (checked 2026-12-15: https://kdp.amazon.com/en_US/help/topic/G2BWJN2BY98T5PV2).
+- The author field takes the pen name, Indigo Quill. KDP says the author name cannot be changed after publication (checked 2026-12-15: https://kdp.amazon.com/en_US/help/topic/G2BWJN2BY98T5PV2).
