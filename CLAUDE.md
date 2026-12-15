@@ -7,6 +7,10 @@ This repository is the single home for the coloring book business trial: all wor
 - `memory/MEMORY.md` is the running memory. Read it first in every session.
 - Record there what a later session would otherwise have to ask again: decisions the owner made (with the date and their words), standing preferences, and pointers to accounts or tools in use. Do not record passwords, keys or payment details.
 
+## Writing rule
+
+- Never use the em dash character (U+2014) anywhere: not in replies to the owner, book text, titles, the listing, or files in this repository. The owner's instruction on 2026-12-15: "do not use this character at all okay ... never". Use a colon, comma, full stop or brackets instead.
+
 ## Saving
 
 Cloud sessions are temporary. Anything not committed and pushed is lost when the session ends.
