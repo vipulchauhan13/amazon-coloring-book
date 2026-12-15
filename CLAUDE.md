@@ -18,5 +18,6 @@ Cloud sessions are temporary. Anything not committed and pushed is lost when the
 
 - Business: a test of whether an AI-made children's colouring book can sell as a paperback on Amazon KDP. Print quality and KDP's file rules matter more than speed.
 - The owner's full brief and production steps are in `brief.md`. Follow its steps in order and stop at each approval point.
-- All image generation goes through the Everygen connector. Do not draw pages with code or SVG.
-- Not set by the owner yet: the name for the title and copyright pages, and the Everygen credit budget. Do not guess either.
+- Image method (changed by the owner on 2026-12-15): no Everygen. The owner said: "You don't have to use any Everygen connector use your own claude and anthorpic models to do the job". Anthropic has no image-generation model, so Claude draws every page as vector line art in code. This replaces the brief's "don't draw the pages yourself with code or SVG" and its credit budget.
+- How pages are drawn: `tools/kit.py` holds the shared style (750 x 1000 canvas, one line weight, shared eyes, cheeks and mouths). Each page is a script in `pages/` that writes `art/pNN.svg` and a preview in `preview/pNN.png`. Reuse the kit for every page so the book looks like one artist drew it. Needs `pip install cairosvg pymupdf`.
+- Not set by the owner yet: the name for the title and copyright pages. Do not guess it.
