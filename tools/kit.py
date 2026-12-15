@@ -8,7 +8,7 @@ import math
 from contextlib import contextmanager
 
 W, H = 750, 1000
-SW = 5.5  # the single line weight used for every outline
+SW = 7.0  # the single line weight used for every outline
 
 
 def _f(v):
@@ -120,13 +120,13 @@ class Art:
         d = "M" + " L".join(f"{_f(x)},{_f(y)}" for x, y in ring) + "Z"
         self.path(d, fill)
 
-    def limb(self, centre, width):
+    def limb(self, centre, width, fill="white"):
         """A constant-width rounded limb: a fat white stroke with a black
         edge. Never folds on tight bends."""
         d = spline(centre, closed=False) if len(centre) > 2 else (
             "M" + " L".join(f"{_f(x)},{_f(y)}" for x, y in centre))
         self.raw(f'<path d="{d}" fill="none" stroke-width="{_f(width + self.sw)}"/>')
-        self.raw(f'<path d="{d}" fill="none" stroke="white" stroke-width="{_f(width - self.sw)}"/>')
+        self.raw(f'<path d="{d}" fill="none" stroke="{fill}" stroke-width="{_f(width - self.sw)}"/>')
 
     @contextmanager
     def g(self, tx=0, ty=0, rot=0, flip=False, cx=0, cy=0):
@@ -160,6 +160,55 @@ class Art:
             f'<path d="M{_f(cx - w)},{_f(cy)} q{_f(w / 2)},{_f(depth)} {_f(w)},0 '
             f'q{_f(w / 2)},{_f(depth)} {_f(w)},0" fill="none"/>'
         )
+
+    # ---- shared props (same shapes on every page) ------------------
+    def heart(self, cx, cy, s=1.0, fill="white"):
+        k = lambda x, y: f"{_f(cx + x * s)},{_f(cy + y * s)}"
+        self.path(f"M{k(0, 32)} C{k(-39, 6)} {k(-45, -30)} {k(-19, -33)} C{k(-7, -34)} {k(0, -24)} {k(0, -16)} "
+                  f"C{k(0, -24)} {k(7, -34)} {k(19, -33)} C{k(45, -30)} {k(39, 6)} {k(0, 32)} Z", fill)
+
+    def star(self, cx, cy, r=30):
+        pts = []
+        for i in range(10):
+            rr = r if i % 2 == 0 else r * 0.5
+            ang = -math.pi / 2 + i * math.pi / 5
+            pts.append((cx + rr * math.cos(ang), cy + rr * math.sin(ang)))
+        self.poly(pts)
+
+    def cloud(self, cx, cy, s=1.0):
+        self.blob([(cx - 70 * s, cy + 22 * s), (cx - 84 * s, cy - 6 * s), (cx - 50 * s, cy - 26 * s),
+                   (cx - 22 * s, cy - 50 * s), (cx + 18 * s, cy - 44 * s), (cx + 40 * s, cy - 22 * s),
+                   (cx + 78 * s, cy - 14 * s), (cx + 80 * s, cy + 18 * s), (cx + 40 * s, cy + 28 * s),
+                   (cx - 30 * s, cy + 28 * s)])
+
+    def sun(self, cx, cy, r=46, rays=8):
+        for i in range(rays):
+            ang = i * 2 * math.pi / rays
+            x1, y1 = cx + (r + 16) * math.cos(ang), cy + (r + 16) * math.sin(ang)
+            x2, y2 = cx + (r + 40) * math.cos(ang), cy + (r + 40) * math.sin(ang)
+            self.line([(x1, y1), (x2, y2)], smooth=False)
+        self.circ(cx, cy, r)
+
+    def flower(self, cx, cy, r=18, petals=5, stem=0, fill="white", centre="white", leaf="white"):
+        """Round-petal flower; stem > 0 draws a stalk of that length first."""
+        if stem:
+            self.line([(cx, cy), (cx, cy + stem)], smooth=False)
+            self.ell(cx + 20, cy + stem * 0.6, 20, 10, rot=-30, fill=leaf)
+        for i in range(petals):
+            ang = -math.pi / 2 + i * 2 * math.pi / petals
+            self.circ(cx + r * 1.25 * math.cos(ang), cy + r * 1.25 * math.sin(ang), r, fill)
+        self.circ(cx, cy, r * 0.8, centre)
+
+    def bush(self, cx, cy, s=1.0):
+        """Round bush sitting on the ground line y = cy."""
+        self.path(f"M{_f(cx - 90 * s)},{_f(cy)} "
+                  f"a{_f(34 * s)},{_f(34 * s)} 0 0 1 {_f(36 * s)},{_f(-44 * s)} "
+                  f"a{_f(44 * s)},{_f(44 * s)} 0 0 1 {_f(84 * s)},{_f(-14 * s)} "
+                  f"a{_f(36 * s)},{_f(36 * s)} 0 0 1 {_f(60 * s)},{_f(58 * s)} Z")
+
+    def grass(self, cx, cy, s=1.0):
+        self.line([(cx - 22 * s, cy), (cx - 26 * s, cy - 26 * s), (cx - 8 * s, cy), (cx, cy - 36 * s),
+                   (cx + 8 * s, cy), (cx + 26 * s, cy - 26 * s), (cx + 22 * s, cy)], smooth=False)
 
     # ---- output ----------------------------------------------------
     def svg(self):

@@ -11,7 +11,7 @@ def bubble(a, x, y, r):
 
 def duck(a):
     """Rubber duck, drawn around (0,0) = bottom centre."""
-    a.blob([(-40, -36), (-70, -60), (-48, -22)])                                                      # tail
+    a.ell(-48, -40, 14, 24, rot=-40)                                                      # tail
     a.ell(0, -26, 54, 28)                                                                             # body
     a.raw('<path d="M-26,-30 q20,24 40,0" fill="none"/>')                                                    # wing
     a.blob([(52, -80), (88, -70), (54, -58)])                                                         # beak

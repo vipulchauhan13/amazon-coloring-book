@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1000" width="750" height="1000">
 <rect width="750" height="1000" fill="white"/>
-<g stroke="black" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+<g stroke="black" stroke-width="7.0" stroke-linejoin="round" stroke-linecap="round">
 <rect x="40" y="318" width="170" height="18" rx="9" fill="white"/>
 <rect x="78" y="336" width="16" height="70" rx="8" fill="white"/>
 <ellipse cx="86" cy="452" rx="30" ry="50" fill="white"/>
@@ -57,9 +57,9 @@
 <path d="M278,622 C284,690 330,714 375,714 C420,714 466,690 472,622 Z" fill="white"/>
 <ellipse cx="375" cy="622" rx="97" ry="24" fill="white"/>
 <path d="M304,626C310,627.3 328.2,633.7 340,634C351.8,634.3 363.3,627.7 375,628C386.7,628.3 398.2,636.3 410,636C421.8,635.7 440,627.7 446,626" fill="none"/>
-<path d="M292,545C288,552.5 269.7,574.2 268,590C266.3,605.8 279.7,631.7 282,640" fill="none" stroke-width="51.5"/>
-<path d="M292,545C288,552.5 269.7,574.2 268,590C266.3,605.8 279.7,631.7 282,640" fill="none" stroke="white" stroke-width="40.5"/>
-<path d="M450,536 L484,566" fill="none" stroke-width="51.5"/>
-<path d="M450,536 L484,566" fill="none" stroke="white" stroke-width="40.5"/>
+<path d="M292,545C288,552.5 269.7,574.2 268,590C266.3,605.8 279.7,631.7 282,640" fill="none" stroke-width="53"/>
+<path d="M292,545C288,552.5 269.7,574.2 268,590C266.3,605.8 279.7,631.7 282,640" fill="none" stroke="white" stroke-width="39"/>
+<path d="M450,536 L484,566" fill="none" stroke-width="53"/>
+<path d="M450,536 L484,566" fill="none" stroke="white" stroke-width="39"/>
 </g>
 </svg>

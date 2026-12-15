@@ -1,0 +1,3 @@
+output/*-DRAFT.pdf
+__pycache__/
+*.tmp
