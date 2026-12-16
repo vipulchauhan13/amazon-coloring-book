@@ -237,7 +237,8 @@ def build(draft=False):
         assert not r.intersects(barcode), "text in the barcode corner"
 
     out = os.path.join(ROOT, "output", "cover-DRAFT.pdf" if draft else "cover.pdf")
-    doc.set_metadata({"title": cfg["title"] + " (cover)"})
+    doc.set_metadata({"title": cfg["title"], "author": cfg.get("author") or "", "producer": "", "creator": "", "creationDate": "", "modDate": ""})
+    doc.del_xml_metadata()
     doc.save(out, garbage=4, deflate=True)
     print(out, f"{page.rect.width / IN:.3f} x {page.rect.height / IN:.3f} in, {pages} pages, spine {spine:.3f} in")
     return out

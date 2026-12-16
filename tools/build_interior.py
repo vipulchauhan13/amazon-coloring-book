@@ -125,7 +125,8 @@ def build(draft=False):
 
     out = os.path.join(ROOT, "output", "interior-DRAFT.pdf" if draft else "interior.pdf")
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    doc.set_metadata({"title": cfg["title"], "author": author if not draft else ""})
+    doc.set_metadata({"title": cfg["title"], "author": author if not draft else "", "producer": "", "creator": "", "creationDate": "", "modDate": ""})
+    doc.del_xml_metadata()
     doc.save(out, garbage=4, deflate=True)
     print(out, doc.page_count, "pages, art scale", scales, "pt per unit")
     return out
