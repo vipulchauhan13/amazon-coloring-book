@@ -13,7 +13,7 @@
 - 2026-12-15: The owner waived the approval gates and delegated title and style: "any, we need to try, learn adapt and optimize until it works"; "create the best selling style". Claude chose the title *Little Paws, Big Days* (the "Busy..." options were too close to the existing "My Busy Baby Animals Coloring Book" series), US spelling "coloring", and a bolder line.
 - 2026-12-15: The owner wants the book available in all Amazon marketplaces: "we should have it available in all markets possible no?".
 
-- 2026-12-16: The owner created their KDP account ("I created an KDP account, now what?"). Not yet confirmed: identity check, bank account and tax profile, which KDP requires before publishing. Next: finish those, then create the paperback using `kdp-setup.md` Part 2.
+- 2026-12-16: The owner created their KDP account and finished its setup ("payment and tax setup is done"). Next: create the paperback using `kdp-setup.md` Part 2, then record the price, the publish date and the listing link here.
 
 ## Open
 
