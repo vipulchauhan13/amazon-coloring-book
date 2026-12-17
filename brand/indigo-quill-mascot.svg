@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<rect width="1000" height="1000" fill="#3F3CB4"/>
+<circle cx="500" cy="500" r="405" fill="#5D5AE0"/>
+<g stroke="#23224F" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(-204.7 37.3) scale(1.58)">
+<ellipse cx="262" cy="205" rx="40" ry="108" fill="#FFF6EC" transform="rotate(-18 262 205)"/>
+<ellipse cx="265" cy="212" rx="17" ry="72" fill="#FFB3C7" transform="rotate(-18 265 212)"/>
+<ellipse cx="488" cy="205" rx="40" ry="108" fill="#FFF6EC" transform="rotate(18 488 205)"/>
+<ellipse cx="485" cy="212" rx="17" ry="72" fill="#FFB3C7" transform="rotate(18 485 212)"/>
+<ellipse cx="375" cy="372" rx="138" ry="116" fill="#FFF6EC"/>
+<ellipse cx="314" cy="384" rx="19" ry="24" fill="#23224F"/>
+<circle cx="308" cy="376" r="7" fill="white" stroke="none"/>
+<ellipse cx="436" cy="384" rx="19" ry="24" fill="#23224F"/>
+<circle cx="430" cy="376" r="7" fill="white" stroke="none"/>
+<ellipse cx="288" cy="432" rx="20" ry="12" fill="#FF9BAA"/>
+<ellipse cx="462" cy="432" rx="20" ry="12" fill="#FF9BAA"/>
+<path d="M360,408C362.5,405.3 387.5,405.3 390,408C392.5,410.7 380,424 375,424C370,424 357.5,410.7 360,408Z" fill="#FFB3C7"/>
+<path d="M339,434 q9,13 18,0 q9,13 18,0" fill="none"/>
+<path d="M522.6,469.9 L572.8,365.6" fill="none" stroke-width="23"/>
+<path d="M522.6,469.9 L572.8,365.6" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+<path d="M512,492 L530.6,471.8 L516.2,464.8Z" fill="#23224F"/>
+<path d="M557.6,397.2 Q585.6,399.0 611.0,376.2 Q631.3,354.8 639.6,337.4 L611.3,331.6 L646.5,323.2 Q659.5,298.4 664.9,275.7 L638.4,270.7 L668.1,259.7 Q677.4,217.4 664.0,176.0 Q630.2,190.9 598.1,229.9 Q563.5,283.3 547.0,345.4 Q542.3,378.2 557.6,397.2 Z" fill="#FFD23F"/>
+<path d="M562.2,387.7 L654.9,195" fill="none"/>
+<path d="M561.1,297.7 L581.7,331" fill="none"/>
+<path d="M588.1,248.4 L606,280.4" fill="none"/>
+<ellipse cx="542" cy="432" rx="27" ry="27" fill="#FFF6EC"/>
+</g>
+<path d="M215,775 Q215,805 245,805 Q215,805 215,835 Q215,805 185,805 Q215,805 215,775 Z" fill="#FFFFFF"/>
+<path d="M770,734 Q770,760 796,760 Q770,760 770,786 Q770,760 744,760 Q770,760 770,734 Z" fill="#FFFFFF"/>
+<path d="M250,230 Q250,250 270,250 Q250,250 250,270 Q250,250 230,250 Q250,250 250,230 Z" fill="#FFFFFF"/>
+</g>
+</svg>

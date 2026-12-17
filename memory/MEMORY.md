@@ -15,6 +15,8 @@
 
 - 2026-12-16: The owner created their KDP account and finished its setup ("payment and tax setup is done"). Next: create the paperback using `kdp-setup.md` Part 2, then record the price, the publish date and the listing link here.
 
+- 2026-12-17: The owner has, or is starting, a channel named Indigo Quill and asked for a profile picture. Two options are in `brand/` (mascot: bunny with a gold quill; emblem: quill only), built by `tools/build_avatar.py`. The owner has not said which platform the channel is on or which option they chose.
+
 ## Open
 
 - 2026-12-15: Pen name decided by the owner: "use this one: Indigo Quill". Final files are built with it.
